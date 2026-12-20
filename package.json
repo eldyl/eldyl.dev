@@ -34,7 +34,7 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/cloudflare": "^14.4.10",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/markdown-remark": "^7.4.0",
     "@astrojs/sitemap": "^3.7.8",
     "@astrojs/ts-plugin": "^1.11.1",
@@ -67,6 +67,6 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2",
-    "wrangler": "^4.172.1"
+    "wrangler": "^4.175.0"
   }
 }
